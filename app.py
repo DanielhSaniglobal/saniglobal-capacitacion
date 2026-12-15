@@ -367,6 +367,16 @@ def load_guide_sections():
 
 sections = load_guide_sections()
 
+# Helper to render important rule on closing leads (24h post-quote)
+def render_cierre_leads_note():
+    """Render an unmissable callout warning not to close leads before 24h after quoting."""
+    st.markdown(f"""<div style="background: {amber_bg}; border: 1px solid {amber_color}; border-left: 4px solid {amber_color}; border-radius: 8px; padding: 0.9rem 1.1rem; margin: 0.75rem 0;">
+<strong style="color: {amber_color}; font-size: 0.92rem;">⚠️ NOTA IMPORTANTE — Regla para cerrar leads (24 horas después de cotizar):</strong>
+<p style="color: {text_color}; font-size: 0.88rem; margin: 0.4rem 0 0 0;">
+Los leads <strong>se pueden cerrar únicamente hasta que pasen 24 horas desde que se les cotizó, nunca antes</strong>. Esto es indispensable para que los <strong>botones de información adicional</strong> funcionen correctamente en caso de que el cliente decida consultarlos.
+</p>
+</div>""", unsafe_allow_html=True)
+
 # Helper to render unified guides (dynamically filtered per tab)
 def render_unified_guides_for_tab(tab_name, sections):
     st.markdown("### 📘 Guías de Operación y Reglas Generales")
@@ -423,6 +433,7 @@ def render_unified_guides_for_tab(tab_name, sections):
     reglas_txt = sections.get("reglas_diarias", "")
     with st.expander("🛠️ 4. Reglas de Operación Diaria"):
         render_markdown_with_images(reglas_txt)
+        render_cierre_leads_note()
         
     # 5. Embudos de Soporte y Regla Especial de Quejas (Filtrado)
     soporte_txt = sections.get("soporte_quejas", "")
@@ -476,6 +487,7 @@ def render_unified_guides_for_tab(tab_name, sections):
         guias_txt = guias_txt.replace("'La calle es estrecha, se requiere camión chico'", "'La trampa está en sótano, requiere manguera extra'")
     with st.expander("📖 6. Guías Prácticas de Operación en Kommo CRM"):
         render_markdown_with_images(guias_txt)
+        render_cierre_leads_note()
         
     # 7. Buenas Prácticas (Filtrado)
     bp_txt = sections.get("buenas_practicas", "")

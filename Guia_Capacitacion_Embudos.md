@@ -114,8 +114,7 @@ Para mantener un CRM ordenado y dar atención oportuna, se deben seguir las sigu
    
    ![Cerrar conversación eliminando tareas](assets/image3.png)
    
-   > [!NOTE]
-   > Cerrar una conversación o marcarla como resuelta **no cambia el embudo ni elimina el historial** del cliente; únicamente sirve para despejar tu bandeja y dar prioridad a los prospectos en proceso activo de cotización o renta.
+   > **Nota:** Cerrar una conversación o marcarla como resuelta **no cambia el embudo ni elimina el historial** del cliente; únicamente sirve para despejar tu bandeja y dar prioridad a los prospectos en proceso activo de cotización o renta.
 
 
 ---
@@ -581,8 +580,9 @@ Las notas son anotaciones internas y permanentes en la tarjeta del lead que no s
 La bandeja de chats es tu canal diario de prospección. Si no la mantienes ordenada, perderás leads.
 * **Importancia de mantener limpia la sección de chats:** Si dejas abiertas conversaciones ya atendidas o acumuladas, el chat se saturará y las conversaciones nuevas irán empujando hacia abajo a los leads entrantes. Estos se sepultarán en el fondo y se perderán porque expirará su ventana de 24 horas.
 * **¿En qué momentos marcar como 'Cerrada' o 'Marcar como resuelto'?**
-  - **Marcar como resuelto:** Se hace en cuanto has contestado la duda del cliente, le enviaste la información y no hay ninguna acción pendiente por hacer de tu parte en el chat. Esto quita la conversación de tu bandeja de chats activos y la mantiene limpia.
-  - **Cerrar conversación / Marcar como cerrada:** Cuando el lead ya fue rechazado definitivamente (ej. Casa Habitación en fosas) o fue transferido a otro embudo (ej. Quejas en baños).
+  - **⚠️ Regla obligatoria (24 horas después de cotizar):** Los leads **solo se pueden cerrar hasta que hayan pasado 24 horas desde que se les cotizó, nunca antes**, para asegurar que los **botones de información adicional** funcionen correctamente en caso de que el cliente los consulte.
+  - **Marcar como resuelto:** Se hace **después de cumplidas las 24 horas de enviada la cotización**, cuando ya contestaste la duda del cliente y no hay ninguna acción pendiente por hacer de tu parte en el chat. Esto quita la conversación de tu bandeja de chats activos y la mantiene limpia.
+  - **Cerrar conversación / Marcar como cerrada:** Cuando el lead ya fue rechazado definitivamente (ej. Casa Habitación en fosas), fue transferido a otro embudo (ej. Quejas en baños), o ya pasaron las 24 horas posteriores a la cotización sin requerir acción activa inmediata.
 * **Filtros de Chat por Usuario:**
   Para ver solo lo que a ti te corresponde y no saturarte con leads ajenos:
   1. Abre la sección de **Chats**.
