@@ -56,7 +56,8 @@ Antes de entrar de lleno, aquí están los términos que usamos constantemente:
 | **Etiqueta (Tag)** | Marcas de color añadidas a la tarjeta del cliente para filtrado rápido, campañas o disparar automatizaciones |
 | **Webhook** | Solicitud HTTP automática para enviar datos a microservicios externos (ej. cotizadores automáticos) |
 | **Ventana de 24h** | Regla de Meta que limita el envío de mensajes libres a 24 horas desde la última interacción del usuario |
-| **Mensaje rápido** | Plantillas de texto predefinidas en Kommo que se invocan con la tecla '/' para agilizar la comunicación |
+| **Plantilla WABA (HSM)** | Plantilla oficial aprobada por Meta/Kommo requerida para iniciar conversación con clientes nuevos o reabrir ventanas de 24h cerradas |
+| **Mensaje rápido** | Plantillas de texto internas en Kommo invocadas con la tecla `/`; solo funcionan cuando ya hay ventana de 24h abierta (no sustituyen a las plantillas WABA) |
 | **Casa Habitación** | Etiqueta y filtro aplicado por el bot para descartar y cerrar solicitudes residenciales no viables en fosas |
 
 ---
@@ -89,7 +90,7 @@ El bot espera **61 minutos**. Si no hay respuesta, pregunta si prefiere recibir 
 #### ⏱️ La Regla de las 24 Horas de Meta
 Meta (WhatsApp, Facebook, Instagram) solo permite responder libremente dentro de las **24 horas posteriores al último mensaje del cliente**. 
 - Si la ventana se cierra, no puedes enviar mensajes libres.
-- Para reabrirla, debes enviar una **Plantilla HSM aprobada** (tiene costo).
+- Para reabrirla —o para **aperturar por primera vez a un cliente nuevo al que nunca le hemos hablado**— debes usar obligatoriamente una **Plantilla WABA/HSM aprobada por Kommo** desde la cuenta `saniglobalmx` (tiene costo por conversación).
 - Por esto, nuestros bots de seguimiento operan a las **21 horas** para enviar el recordatorio antes de que expire la ventana.
 - **Tu deber:** Responde rápido. No dejes conversaciones abiertas de un día para otro si están a punto de expirar.
 
@@ -589,3 +590,10 @@ La bandeja de chats es tu canal diario de prospección. Si no la mantienes orden
   2. Haz clic en la barra de búsqueda y filtros.
   3. En el campo **Responsable**, selecciona tu usuario (ej. Daniel Herrera o Livier Mora).
   4. Guarda el filtro. Ahora la pantalla te mostrará **únicamente** las conversaciones de leads asignados a ti, manteniendo tu espacio de trabajo enfocado al 100%.
+
+### 5. 📲 Apertura Segura de Clientes Nuevos (Primer Contacto Saliente)
+Cuando necesites contactar por WhatsApp a un cliente al que **nunca le hemos hablado antes** en Kommo CRM, sigue este flujo obligatorio para cuidar nuestra línea oficial `saniglobalmx`:
+1. **Leads → + Nuevo lead:** Ingresa a **Leads** en el embudo correspondiente y haz clic en **+ Nuevo lead**.
+2. **Agregar número de teléfono:** Captura el número con código de país completo sin espacios ni guiones (ej. `+523312345678`) y guarda.
+3. **Clic en el número → Cuenta `saniglobalmx` + Nombre:** Haz clic sobre el número guardado, selecciona agregarlo/enviarlo desde la cuenta oficial **`saniglobalmx`** y asigna el **nombre del contacto o empresa** para que las variables dinámicas funcionen correctamente.
+4. **Enviar plantilla validada por Kommo (WABA):** Selecciona una **plantilla aprobada/validada por Kommo** (nunca texto libre ni mensajes rápidos `/`) y envíala una sola vez. Cuando el cliente responda se abrirá la ventana de 24 horas.

@@ -377,6 +377,77 @@ Los leads <strong>se pueden cerrar únicamente hasta que pasen 24 horas desde qu
 </p>
 </div>""", unsafe_allow_html=True)
 
+# Helper to render safe outbound opening of new clients in Kommo CRM
+def render_apertura_segura_cliente():
+    """Render step-by-step training for safely initiating outbound contact with a brand-new client."""
+    st.markdown(f"""<p style="font-size: 0.9rem; color: {text_color}; margin-bottom: 0.75rem;">
+Cuando necesites contactar por WhatsApp a un cliente o prospecto <strong>al que nunca le hemos hablado antes</strong> en Kommo CRM (por ejemplo, un teléfono recibido por llamada, recomendación o correo), sigue estrictamente este procedimiento para proteger nuestra línea oficial y asegurar la entrega del mensaje.
+</p>
+
+<div style="background: {red_bg}; border: 1px solid {red_color}; border-left: 4px solid {red_color}; border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 1rem;">
+<strong style="color: {red_color}; font-size: 0.9rem;">⚠️ Regla de Seguridad Meta / WABA (Cero texto libre al inicio):</strong>
+<p style="color: {text_color}; font-size: 0.86rem; margin: 0.35rem 0 0 0;">
+Como el cliente nunca nos ha escrito antes, la <strong>ventana de 24 horas está cerrada</strong>. No intentes mandar mensajes de texto libre ni <em>Mensajes Rápidos (<code>/</code>)</em> en el primer contacto: debes iniciar obligatoriamente con una <strong>plantilla validada por Kommo (WABA/HSM)</strong> desde la cuenta <strong><code>saniglobalmx</code></strong>. Enviar solo una plantilla evita bloqueos, reportes de spam o afectaciones en la calidad de nuestra línea oficial.
+</p>
+</div>
+
+<div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid {accent_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
+<div style="display: flex; align-items: center; gap: 10px;">
+<span style="background: {accent_color}; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">1</span>
+<strong style="color: {text_color}; font-size: 0.95rem;">Ir a Leads y crear un "Nuevo lead"</strong>
+<span style="background: rgba(37,99,235,0.1); color: {accent_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">LEADS</span>
+</div>
+<p style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
+Entra a la sección de <strong>Leads</strong> en el menú izquierdo de Kommo CRM (asegurándote de estar en el embudo de tu área) y haz clic en el botón <strong>+ Nuevo lead</strong>.
+</p>
+</div>
+
+<div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid {accent_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
+<div style="display: flex; align-items: center; gap: 10px;">
+<span style="background: {accent_color}; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">2</span>
+<strong style="color: {text_color}; font-size: 0.95rem;">Agregar el número de teléfono del cliente</strong>
+<span style="background: rgba(37,99,235,0.1); color: {accent_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">TELÉFONO</span>
+</div>
+<p style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
+Dentro de la tarjeta del nuevo lead, agrega el <strong>número de teléfono</strong> en el campo de contacto con código de país completo y sin espacios ni guiones (para México: <strong><code>+52</code></strong> + 10 dígitos, ej. <code>+523312345678</code>) y guarda los cambios. Esto evita contactos duplicados cuando el cliente responda.
+</p>
+</div>
+
+<div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid {green_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
+<div style="display: flex; align-items: center; gap: 10px;">
+<span style="background: {green_color}; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">3</span>
+<strong style="color: {text_color}; font-size: 0.95rem;">Dar clic al número, agregarlo a la cuenta saniglobalmx y poner nombre</strong>
+<span style="background: {green_bg}; color: {green_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">CUENTA OFICIAL</span>
+</div>
+<div style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
+Haz <strong>clic directamente sobre el número de teléfono</strong> que acabas de guardar:
+<ul style="margin: 4px 0 0 0; padding-left: 18px;">
+<li>Selecciona la opción para <strong>agregarlo / iniciar conversación en la cuenta oficial <code>saniglobalmx</code></strong> (asegúrate de no elegir ningún otro canal).</li>
+<li><strong>Coloca el nombre completo del cliente o empresa</strong> en el contacto y en la tarjeta del lead. Esto garantiza que las variables dinámicas de las plantillas (como <code>{{{{contact.name}}}}</code>) se llenen correctamente y no salgan vacías.</li>
+</ul>
+</div>
+</div>
+
+<div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid {amber_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
+<div style="display: flex; align-items: center; gap: 10px;">
+<span style="background: {amber_color}; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">4</span>
+<strong style="color: {text_color}; font-size: 0.95rem;">Enviar una plantilla validada por Kommo (Meta / WABA)</strong>
+<span style="background: {amber_bg}; color: {amber_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">PLANTILLA WABA</span>
+</div>
+<p style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
+En el cuadro de conversación, abre el selector de <strong>plantillas aprobadas/validadas por Kommo (WABA)</strong>, elige la plantilla de primer contacto autorizada y envíala <strong>una sola vez</strong>. Una vez que el cliente te responda, se abrirá automáticamente la <strong>ventana de 24 horas</strong> y ya podrás chatear de forma normal o usar tus mensajes rápidos (<code>/</code>).
+</p>
+</div>
+
+<div style="background: {bg_subtle}; border: 1px solid {accent_color}; border-left: 4px solid {accent_color}; border-radius: 8px; padding: 0.85rem 1rem; margin-top: 0.5rem;">
+<strong style="color: {accent_color}; font-size: 0.88rem;">📌 Recomendaciones operativas al crear el lead manual:</strong>
+<ul style="font-size: 0.84rem; color: {text_color}; margin: 0.4rem 0 0 0; padding-left: 18px;">
+<li>Verifica que tú quedes asignado como <strong>Responsable</strong> de la tarjeta.</li>
+<li>Ubica el lead en la etapa adecuada según tu embudo (si vas a atenderlo personalmente, colócalo en una etapa de atención humana/manual para evitar que se cruce un bot automático de bienvenida cuando responda).</li>
+<li>Programa de inmediato una <strong>tarea de seguimiento</strong> para que la tarjeta no aparezca sin tarea (en rojo).</li>
+</ul>
+</div>""", unsafe_allow_html=True)
+
 # Helper to render unified guides (dynamically filtered per tab)
 def render_unified_guides_for_tab(tab_name, sections):
     st.markdown("### 📘 Guías de Operación y Reglas Generales")
@@ -524,6 +595,9 @@ def render_unified_guides_for_tab(tab_name, sections):
             filtered_tabla.append(line)
     with st.expander("📌 8. Tabla Resumen de Reglas, Cupones y Gestión de Quejas"):
         render_markdown_with_images("\n".join(filtered_tabla))
+
+    with st.expander("📲 9. Cómo Aperturar de Manera Segura un Cliente Nuevo (Primer Contacto)"):
+        render_apertura_segura_cliente()
 
 # Helper to render the Q&A filtered
 def render_qa_for_tab(tab_name, sections):
@@ -1138,6 +1212,10 @@ with tab_recursos:
     # ---- SECTION 3: MENSAJES RÁPIDOS ----
     st.markdown("### ⚡ Mensajes Rápidos (Plantillas de Texto)")
     st.markdown("Buscador de mensajes rápidos y material de apoyo para interactuar con los clientes en Kommo CRM.")
+    st.markdown(f"""<div style="background: {amber_bg}; border: 1px solid {amber_color}; border-left: 4px solid {amber_color}; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 0.9rem;">
+<strong style="color: {amber_color}; font-size: 0.86rem;">ℹ️ Importante sobre Mensajes Rápidos (<code>/</code>):</strong>
+<span style="color: {text_color}; font-size: 0.85rem;"> Estas plantillas funcionan <strong>únicamente cuando el chat ya tiene una ventana de 24 horas abierta</strong>. Si nunca le hemos hablado al cliente, primero debes abrir la conversación desde <strong>Leads → + Nuevo lead → clic al número → cuenta <code>saniglobalmx</code></strong> enviando una <strong>plantilla validada por Kommo (WABA)</strong>.</span>
+</div>""", unsafe_allow_html=True)
 
     # Search bar for templates
     search_tmpl = st.text_input("Buscar plantilla por título o contenido:", placeholder="Escribe aquí para buscar...")
