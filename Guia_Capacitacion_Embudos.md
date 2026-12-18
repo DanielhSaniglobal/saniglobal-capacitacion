@@ -90,7 +90,7 @@ El bot espera **61 minutos**. Si no hay respuesta, pregunta si prefiere recibir 
 #### ⏱️ La Regla de las 24 Horas de Meta
 Meta (WhatsApp, Facebook, Instagram) solo permite responder libremente dentro de las **24 horas posteriores al último mensaje del cliente**. 
 - Si la ventana se cierra, no puedes enviar mensajes libres.
-- Para reabrirla —o para **aperturar por primera vez a un cliente nuevo al que nunca le hemos hablado**— debes usar obligatoriamente una **Plantilla WABA/HSM aprobada por Kommo** desde la cuenta `saniglobalmx` (tiene costo por conversación).
+- Para reabrirla —o para **aperturar por primera vez a un cliente nuevo al que nunca le hemos hablado**— debes usar obligatoriamente una **Plantilla WABA/HSM aprobada por Kommo** desde el ícono de rayo (⚡) en la cuenta `Saniglobalmx (Saniglobal)` (tiene costo por conversación).
 - Por esto, nuestros bots de seguimiento operan a las **21 horas** para enviar el recordatorio antes de que expire la ventana.
 - **Tu deber:** Responde rápido. No dejes conversaciones abiertas de un día para otro si están a punto de expirar.
 
@@ -592,8 +592,9 @@ La bandeja de chats es tu canal diario de prospección. Si no la mantienes orden
   4. Guarda el filtro. Ahora la pantalla te mostrará **únicamente** las conversaciones de leads asignados a ti, manteniendo tu espacio de trabajo enfocado al 100%.
 
 ### 5. 📲 Apertura Segura de Clientes Nuevos (Primer Contacto Saliente)
-Cuando necesites contactar por WhatsApp a un cliente al que **nunca le hemos hablado antes** en Kommo CRM, sigue este flujo obligatorio para cuidar nuestra línea oficial `saniglobalmx`:
+Cuando necesites contactar por WhatsApp a un cliente al que **nunca le hemos hablado antes** en Kommo CRM, sigue este flujo obligatorio para cuidar nuestra línea oficial `Saniglobalmx (Saniglobal)`:
 1. **Leads → + Nuevo lead:** Ingresa a **Leads** en el embudo correspondiente y haz clic en **+ Nuevo lead**.
-2. **Agregar número de teléfono:** Captura el número con código de país completo sin espacios ni guiones (ej. `+523312345678`) y guarda.
-3. **Clic en el número → Cuenta `saniglobalmx` + Nombre:** Haz clic sobre el número guardado, selecciona agregarlo/enviarlo desde la cuenta oficial **`saniglobalmx`** y asigna el **nombre del contacto o empresa** para que las variables dinámicas funcionen correctamente.
-4. **Enviar plantilla validada por Kommo (WABA):** Selecciona una **plantilla aprobada/validada por Kommo** (nunca texto libre ni mensajes rápidos `/`) y envíala una sola vez. Cuando el cliente responda se abrirá la ventana de 24 horas.
+2. **Agregar teléfono (solo 10 dígitos):** Captura únicamente los **10 dígitos** del número (ej. `3312345678`), **sin agregar el `52`**, y guarda.
+3. **Clic en el número → Cuenta `Saniglobalmx (Saniglobal)` + Nombre:** Haz clic sobre el número guardado, selecciona agregarlo a la cuenta oficial **`Saniglobalmx (Saniglobal)`** y asigna el **nombre del contacto o empresa** para que las variables dinámicas funcionen correctamente.
+4. **Ícono de rayo (⚡) → Plantilla preaprobada (saludo sencillo) o crear nueva:** En el recuadro del área de escritura del chat, da clic en el **ícono de rayo (⚡)**. Ahí puedes buscar una plantilla preaprobada (se recomienda usar una de **saludo sencillo**, como `SALUDO`, `SALUDO 2` o `Hola, buenos días.`), o bien crear una **Plantilla de WhatsApp (WABA)** nueva. Envíala sin editar su texto; cuando el cliente responda se abrirá la ventana de 24 horas.
+* **Cómo crear una nueva Plantilla de WhatsApp (WABA) aprobada por Meta:** *(No confundir con Mensajes Rápidos de `Ajustes → Mensajes rápidos`)*. Desde el selector **⚡** del chat o en **Automatizaciones → Plantillas → Plantillas de chat → + Nueva plantilla**, selecciona **Plantilla de WhatsApp** en la cuenta `Saniglobalmx (Saniglobal)`, asigna nombre, categoría (**Marketing** o **Utilidad**) e idioma **Español**, redacta el cuerpo y envíala a revisión de Meta (requiere rol Administrador y esperar aprobación antes de poder enviarla).

@@ -387,7 +387,7 @@ Cuando necesites contactar por WhatsApp a un cliente o prospecto <strong>al que 
 <div style="background: {red_bg}; border: 1px solid {red_color}; border-left: 4px solid {red_color}; border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 1rem;">
 <strong style="color: {red_color}; font-size: 0.9rem;">⚠️ Regla de Seguridad Meta / WABA (Cero texto libre al inicio):</strong>
 <p style="color: {text_color}; font-size: 0.86rem; margin: 0.35rem 0 0 0;">
-Como el cliente nunca nos ha escrito antes, la <strong>ventana de 24 horas está cerrada</strong>. No intentes mandar mensajes de texto libre ni <em>Mensajes Rápidos (<code>/</code>)</em> en el primer contacto: debes iniciar obligatoriamente con una <strong>plantilla validada por Kommo (WABA/HSM)</strong> desde la cuenta <strong><code>saniglobalmx</code></strong>. Enviar solo una plantilla evita bloqueos, reportes de spam o afectaciones en la calidad de nuestra línea oficial.
+Como el cliente nunca nos ha escrito antes, la <strong>ventana de 24 horas está cerrada</strong>. No intentes mandar mensajes de texto libre en el primer contacto: debes iniciar obligatoriamente desde la cuenta <strong><code>Saniglobalmx (Saniglobal)</code></strong> enviando una <strong>plantilla de WhatsApp validada por Kommo (WABA)</strong> mediante el <strong>ícono de rayo (⚡)</strong>. Enviar solo una plantilla preaprobada evita bloqueos, reportes de spam o afectaciones en la calidad de nuestra línea oficial.
 </p>
 </div>
 
@@ -405,24 +405,24 @@ Entra a la sección de <strong>Leads</strong> en el menú izquierdo de Kommo CRM
 <div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid {accent_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
 <div style="display: flex; align-items: center; gap: 10px;">
 <span style="background: {accent_color}; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">2</span>
-<strong style="color: {text_color}; font-size: 0.95rem;">Agregar el número de teléfono del cliente</strong>
-<span style="background: rgba(37,99,235,0.1); color: {accent_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">TELÉFONO</span>
+<strong style="color: {text_color}; font-size: 0.95rem;">Agregar únicamente los 10 dígitos del teléfono (NO poner 52)</strong>
+<span style="background: rgba(37,99,235,0.1); color: {accent_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">10 DÍGITOS</span>
 </div>
 <p style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
-Dentro de la tarjeta del nuevo lead, agrega el <strong>número de teléfono</strong> en el campo de contacto con código de país completo y sin espacios ni guiones (para México: <strong><code>+52</code></strong> + 10 dígitos, ej. <code>+523312345678</code>) y guarda los cambios. Esto evita contactos duplicados cuando el cliente responda.
+Dentro de la tarjeta del nuevo lead, agrega el número telefónico capturando <strong>únicamente los 10 dígitos</strong>, sin espacios ni guiones y <strong>sin agregar el código <code>52</code> / <code>+52</code></strong> (ej. <code>3312345678</code>), y guarda los cambios.
 </p>
 </div>
 
 <div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid {green_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
 <div style="display: flex; align-items: center; gap: 10px;">
 <span style="background: {green_color}; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">3</span>
-<strong style="color: {text_color}; font-size: 0.95rem;">Dar clic al número, agregarlo a la cuenta saniglobalmx y poner nombre</strong>
+<strong style="color: {text_color}; font-size: 0.95rem;">Dar clic al número, elegir Saniglobalmx (Saniglobal) y poner nombre</strong>
 <span style="background: {green_bg}; color: {green_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">CUENTA OFICIAL</span>
 </div>
 <div style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
 Haz <strong>clic directamente sobre el número de teléfono</strong> que acabas de guardar:
 <ul style="margin: 4px 0 0 0; padding-left: 18px;">
-<li>Selecciona la opción para <strong>agregarlo / iniciar conversación en la cuenta oficial <code>saniglobalmx</code></strong> (asegúrate de no elegir ningún otro canal).</li>
+<li>Selecciona la opción para agregarlo / iniciar conversación en la cuenta oficial <strong><code>Saniglobalmx (Saniglobal)</code></strong>.</li>
 <li><strong>Coloca el nombre completo del cliente o empresa</strong> en el contacto y en la tarjeta del lead. Esto garantiza que las variables dinámicas de las plantillas (como <code>{{{{contact.name}}}}</code>) se llenen correctamente y no salgan vacías.</li>
 </ul>
 </div>
@@ -431,12 +431,34 @@ Haz <strong>clic directamente sobre el número de teléfono</strong> que acabas 
 <div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid {amber_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
 <div style="display: flex; align-items: center; gap: 10px;">
 <span style="background: {amber_color}; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">4</span>
-<strong style="color: {text_color}; font-size: 0.95rem;">Enviar una plantilla validada por Kommo (Meta / WABA)</strong>
-<span style="background: {amber_bg}; color: {amber_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">PLANTILLA WABA</span>
+<strong style="color: {text_color}; font-size: 0.95rem;">Abrir el ícono de rayo (⚡) en el chat y enviar plantilla validada</strong>
+<span style="background: {amber_bg}; color: {amber_color}; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">ÍCONO RAYO ⚡</span>
 </div>
-<p style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
-En el cuadro de conversación, abre el selector de <strong>plantillas aprobadas/validadas por Kommo (WABA)</strong>, elige la plantilla de primer contacto autorizada y envíala <strong>una sola vez</strong>. Una vez que el cliente te responda, se abrirá automáticamente la <strong>ventana de 24 horas</strong> y ya podrás chatear de forma normal o usar tus mensajes rápidos (<code>/</code>).
-</p>
+<div style="font-size: 0.85rem; color: {text_muted}; margin: 8px 0 0 38px;">
+En el <strong>recuadro del área de escritura del chat</strong>, haz clic en el <strong>ícono de rayo (⚡)</strong> para desplegar las plantillas:
+<ul style="margin: 4px 0 0 0; padding-left: 18px;">
+<li><strong>Buscar plantilla preaprobada:</strong> Usa el buscador para elegir una plantilla de WhatsApp validada por Kommo. Se recomienda utilizar una de <strong>saludo sencillo</strong> (por ejemplo: <code>SALUDO</code>, <code>SALUDO 2</code> o <code>Hola, buenos días.</code>), o bien crear una nueva si se requiere.</li>
+<li><strong>No edites el texto prellenado:</strong> Envía la plantilla tal como aparece (una sola vez). Si modificas manualmente el texto en el recuadro antes de enviarlo, Meta lo tratará como mensaje libre y lo bloqueará.</li>
+<li>Una vez que el cliente responda, se abrirá automáticamente la <strong>ventana de 24 horas</strong> para conversar de forma normal.</li>
+</ul>
+</div>
+</div>
+
+<div style="background: {card_bg}; border: 1px solid {border_color}; border-left: 4px solid #8b5cf6; border-radius: 8px; padding: 12px 16px; margin-bottom: 10px;">
+<div style="display: flex; align-items: center; gap: 10px;">
+<span style="background: #8b5cf6; color: #fff; width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.85rem; flex-shrink: 0;">+</span>
+<strong style="color: {text_color}; font-size: 0.92rem;">¿Cómo crear una nueva Plantilla de WhatsApp validada por Kommo / Meta?</strong>
+<span style="background: rgba(139,92,246,0.1); color: #8b5cf6; padding: 2px 8px; border-radius: 4px; font-size: 0.72rem; font-weight: 700; margin-left: auto;">NUEVA PLANTILLA WABA</span>
+</div>
+<div style="font-size: 0.84rem; color: {text_muted}; margin: 8px 0 0 38px;">
+<em>(Nota: No confundir con los Mensajes Rápidos internos de <code>Ajustes → Mensajes rápidos</code>; esos no sirven para aperturar clientes nuevos).</em> Para dar de alta una plantilla oficial de WhatsApp:
+<ol style="margin: 4px 0 0 0; padding-left: 18px;">
+<li>Desde el acceso de creación en el selector <strong>⚡</strong> del chat (o en <strong>Automatizaciones → Plantillas → Plantillas de chat → + Nueva plantilla</strong>), elige <strong>Plantilla de WhatsApp</strong> vinculada a la cuenta <strong><code>Saniglobalmx (Saniglobal)</code></strong>.</li>
+<li>Define un nombre identificador corto (ej. <code>saludo_inicial</code>), selecciona idioma <strong>Español</strong> y categoría (<strong>Marketing</strong> para primer contacto comercial o <strong>Utilidad</strong> para avisos).</li>
+<li>Redacta el cuerpo del mensaje (si usas variables como <code>{{{{contact.name}}}}</code>, recuerda que el contacto debe tener nombre) y envíala a revisión.</li>
+<li><strong>Aprobación de Meta y permisos:</strong> Meta revisa la plantilla (puede tardar desde minutos hasta 24–48h) y solo podrás enviarla cuando aparezca como <strong>Aprobada</strong>. Si tu usuario no tiene permisos de Administrador para crear plantillas WABA, solicítala al administrador de Kommo.</li>
+</ol>
+</div>
 </div>
 
 <div style="background: {bg_subtle}; border: 1px solid {accent_color}; border-left: 4px solid {accent_color}; border-radius: 8px; padding: 0.85rem 1rem; margin-top: 0.5rem;">
@@ -1214,7 +1236,7 @@ with tab_recursos:
     st.markdown("Buscador de mensajes rápidos y material de apoyo para interactuar con los clientes en Kommo CRM.")
     st.markdown(f"""<div style="background: {amber_bg}; border: 1px solid {amber_color}; border-left: 4px solid {amber_color}; border-radius: 8px; padding: 0.75rem 1rem; margin-bottom: 0.9rem;">
 <strong style="color: {amber_color}; font-size: 0.86rem;">ℹ️ Importante sobre Mensajes Rápidos (<code>/</code>):</strong>
-<span style="color: {text_color}; font-size: 0.85rem;"> Estas plantillas funcionan <strong>únicamente cuando el chat ya tiene una ventana de 24 horas abierta</strong>. Si nunca le hemos hablado al cliente, primero debes abrir la conversación desde <strong>Leads → + Nuevo lead → clic al número → cuenta <code>saniglobalmx</code></strong> enviando una <strong>plantilla validada por Kommo (WABA)</strong>.</span>
+<span style="color: {text_color}; font-size: 0.85rem;"> Estas plantillas funcionan <strong>únicamente cuando el chat ya tiene una ventana de 24 horas abierta</strong>. Si nunca le hemos hablado al cliente, primero debes abrir la conversación desde <strong>Leads → + Nuevo lead → 10 dígitos (sin 52) → clic al número → cuenta <code>Saniglobalmx (Saniglobal)</code></strong> y enviar una <strong>plantilla preaprobada (ej. saludo sencillo)</strong> desde el <strong>ícono de rayo (⚡)</strong> del chat.</span>
 </div>""", unsafe_allow_html=True)
 
     # Search bar for templates
