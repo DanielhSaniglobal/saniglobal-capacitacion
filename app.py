@@ -470,6 +470,17 @@ En el <strong>recuadro del área de escritura del chat</strong>, haz clic en el 
 </ul>
 </div>""", unsafe_allow_html=True)
 
+# Helper to render critical pipeline stages & clean inbox priority box (red alert)
+def render_prioridad_etapas_criticas(apoyo_stage):
+    """Render a highlighted red callout box for critical stages and clean inbox priority."""
+    st.markdown(f"""<div style="background: {red_bg}; border: 1.5px solid {red_color}; border-left: 5px solid {red_color}; border-radius: 8px; padding: 1rem 1.15rem; margin: 0.75rem 0;">
+<strong style="color: {red_color}; font-size: 0.94rem;">🚨 PRIORIDAD MÁXIMA — Revisión constante de "{apoyo_stage}" y etapas críticas:</strong>
+<p style="color: {text_color}; font-size: 0.88rem; margin: 0.45rem 0 0 0; line-height: 1.55;">
+Consulta de forma prioritaria la etapa de <code>{apoyo_stage}</code>: estos prospectos requieren atención directa e inmediata porque el bot no logró calificar su duda o solicitaron hablar directamente con un asesor.<br><br>
+<strong>También mantente muy pendiente de las etapas de <code>Leads entrantes</code>, <code>Atención bot</code>, <code>Solicitud de cotización</code> y <code>Embudo caliente</code></strong>, ya que <strong>son las etapas más críticas</strong>. Lo ideal es siempre tener una <strong>bandeja de entrada limpia, con no más de 10 conversaciones abiertas</strong> y <strong>ningún lead atorado</strong> en las etapas antes mencionadas; esto debe ser prioridad.
+</p>
+</div>""", unsafe_allow_html=True)
+
 # Helper to render unified guides (dynamically filtered per tab)
 def render_unified_guides_for_tab(tab_name, sections):
     st.markdown("### 📘 Guías de Operación y Reglas Generales")
@@ -584,17 +595,18 @@ def render_unified_guides_for_tab(tab_name, sections):
         
     # 7. Buenas Prácticas (Filtrado)
     bp_txt = sections.get("buenas_practicas", "")
-    if tab_name == "banos":
-        bp_txt = bp_txt.replace("(Baños, Fosas y Trampas)", "(Baños)")
-        bp_txt = bp_txt.replace("`apoyo humano` en todos los embudos (Baños, Fosas y Trampas)", "la etapa de `apoyo humano` en el embudo de Baños")
-    elif tab_name == "fosas":
-        bp_txt = bp_txt.replace("(Baños, Fosas y Trampas)", "(Fosas)")
-        bp_txt = bp_txt.replace("`apoyo humano` en todos los embudos (Baños, Fosas y Trampas)", "la etapa de `apoyo humano fosas` en el embudo de Fosas")
-    elif tab_name == "trampas":
-        bp_txt = bp_txt.replace("(Baños, Fosas y Trampas)", "(Trampas)")
-        bp_txt = bp_txt.replace("`apoyo humano` en todos los embudos (Baños, Fosas y Trampas)", "la etapa de `APOYO HUMANO` en el embudo de Trampas")
+    tab_label = {"banos": "(Baños)", "fosas": "(Fosas)", "trampas": "(Trampas)"}.get(tab_name, "")
+    if tab_label:
+        bp_txt = bp_txt.replace("(Baños, Fosas y Trampas)", tab_label)
+    apoyo_stage_short = {
+        "banos": "apoyo humano",
+        "fosas": "apoyo humano fosas",
+        "trampas": "APOYO HUMANO",
+    }.get(tab_name, "apoyo humano")
+    bp_lines = [l for l in bp_txt.split("\n") if "Revisión constante de" not in l and "Estar revisando constantemente las etapas" not in l]
     with st.expander("🚀 7. Buenas Prácticas de Servicio en Ventas"):
-        render_markdown_with_images(bp_txt)
+        render_markdown_with_images("\n".join(bp_lines))
+        render_prioridad_etapas_criticas(apoyo_stage_short)
         
     # 8. Tabla Resumen (Filtrado)
     tabla_txt = sections.get("tabla_resumen", "")
